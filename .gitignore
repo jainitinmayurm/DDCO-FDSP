@@ -1,0 +1,8 @@
+node_modules/
+web/dist/
+verilog/tb
+verilog/tw
+*.vcd
+.env*
+.DS_Store
+Fire_Detection_Sprinkler_Report.pdf
